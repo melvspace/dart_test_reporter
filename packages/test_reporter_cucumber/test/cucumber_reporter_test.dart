@@ -89,6 +89,14 @@ void main() {
       'Cucumber Messages (${messages.absolute.path}): invalid Cucumber Messages data',
     ]);
   });
+
+  test('warns on a wrong envelope field type after a passing run', () async {
+    final reporter = createReporter();
+    await messages.writeAsString('{"testStepFinished":[]}\n');
+
+    await send(reporter, const TestExitEvent(time: 10, exitCode: 0));
+    expect(output.last, endsWith('invalid Cucumber Messages data'));
+  });
 }
 
 String _run({bool retry = false}) {

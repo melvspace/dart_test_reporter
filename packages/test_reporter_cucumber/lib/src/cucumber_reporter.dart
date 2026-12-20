@@ -48,6 +48,9 @@ class CucumberReporter implements TestReporter {
       _warn('invalid NDJSON');
     } on cm.SchemaViolationException {
       _warn('invalid Cucumber Messages data');
+    } on TypeError {
+      // The generated decoder casts fields to their expected JSON types.
+      _warn('invalid Cucumber Messages data');
     } on StateError {
       // The generated decoder throws StateError for unknown enum values.
       _warn('invalid Cucumber Messages data');
