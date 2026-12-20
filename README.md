@@ -82,7 +82,7 @@ Allure results are placed in `allure-results` folder in project root folder.
 
 Show the failing Gherkin scenario, step, and feature line in the build log
 alongside regular Dart test output. The adapter reads Cucumber Messages NDJSON
-produced by tools such as Gherkart.
+from your test suite.
 
 ## [Allure Server CLI](packages/allure_server_cli/)
 

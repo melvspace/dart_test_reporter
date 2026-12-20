@@ -12,13 +12,8 @@ FAIL  Checkout with a saved card
 ## Setup
 
 Add `test_reporter` and `test_reporter_cucumber` as dev dependencies. Configure
-your suite to write `cucumber-messages.ndjson` in the working directory. With
-Gherkart, import `package:gherkart/gherkart_io.dart` and pass this reporter to
-`runBddTests`:
-
-```dart
-final reporter = NdjsonFileReporter(outputPath: 'cucumber-messages.ndjson');
-```
+your test suite to write Cucumber Messages NDJSON to `cucumber-messages.ndjson`
+in the working directory.
 
 Run the suite with the adapter:
 
