@@ -78,6 +78,12 @@ Allure results are placed in `allure-results` folder in project root folder.
 > 
 > Full spec support is needs further development
 
+## [`test_reporter_cucumber` - Cucumber Messages Adapter](packages/test_reporter_cucumber/)
+
+Show the failing Gherkin scenario, step, and feature line in the build log
+alongside regular Dart test output. The adapter reads Cucumber Messages NDJSON
+from your test suite.
+
 ## [Allure Server CLI](packages/allure_server_cli/)
 
 `allures` is meant to be used to upload reports to OSS [Allure Server](https://github.com/kochetkov-ma/allure-server)
